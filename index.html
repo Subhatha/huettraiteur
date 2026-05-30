@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>HUET TRAITEUR</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<!-- NAVBAR -->
+
+<header class="header">
+
+<nav class="navbar">
+
+<a href="#" class="logo">
+HUET TRAITEUR
+</a>
+
+<ul class="nav-links">
+
+<li>
+<a href="#home" data-key="navHome">Home</a>
+</li>
+
+<li>
+<a href="#services" data-key="navServices">Services</a>
+</li>
+
+<li>
+<a href="#contact" data-key="navContact">Contact</a>
+</li>
+
+</ul>
+
+<div class="lang-switch">
+
+<button onclick="changeLanguage('en')">
+EN
+</button>
+
+<button onclick="changeLanguage('fr')">
+FR
+</button>
+
+<button onclick="changeLanguage('de')">
+DE
+</button>
+
+</div>
+
+<div class="hamburger">
+<span></span>
+<span></span>
+<span></span>
+</div>
+
+</nav>
+
+</header>
+
+<!-- HERO -->
+
+<section id="home" class="hero">
+
+<img src="images/chalet.jpeg" alt="Huet Traiteur">
+
+<div class="hero-overlay"></div>
+
+<div class="hero-content">
+
+<h1 data-key="heroTitle">
+Authentic Catering Experiences
+</h1>
+
+<p data-key="heroSubtitle">
+For festivals, private events and family celebrations.
+</p>
+
+<div class="hero-buttons">
+
+<a href="#contact" class="btn btn-primary" data-key="quoteBtn">
+Request A Quote
+</a>
+
+<a href="#services" class="btn btn-secondary" data-key="serviceBtn">
+Our Services
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- SERVICES -->
+
+<section id="services" class="services">
+
+<div class="container">
+
+<div class="section-title">
+
+<span>
+HUET TRAITEUR
+</span>
+
+<h2 data-key="servicesTitle">
+Our Services
+</h2>
+
+</div>
+
+<div class="service-grid">
+
+<div class="service-card">
+
+<div class="service-number">
+01
+</div>
+
+<h3 data-key="cocktailTitle">
+Cocktail Aperitif
+</h3>
+
+<p data-key="cocktailText">
+Elegant cocktail receptions adapted to your event.
+A refined selection of appetizers and quality products.
+</p>
+
+</div>
+
+<div class="service-card">
+
+<div class="service-number">
+02
+</div>
+
+<h3 data-key="familyTitle">
+Family Meals
+</h3>
+
+<p data-key="familyText">
+Request an offer for your family gatherings.
+Various menu options are available and can be adapted to your needs.
+</p>
+
+</div>
+
+<div class="service-card">
+
+<div class="service-number">
+03
+</div>
+
+<h3 data-key="foodtruckTitle">
+Food Truck & Giant Paella
+</h3>
+
+<p data-key="foodtruckText">
+Breton crêpes, galettes, burgers, fresh fries and giant paella.
+Every event is customized to your requirements.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- FEATURE IMAGE -->
+
+<section class="feature-image">
+
+<img src="images/crepes.jpg" alt="Crepes">
+
+<div class="feature-overlay">
+
+<h2 data-key="featureTitle">
+Traditional Taste. Modern Experience.
+</h2>
+
+</div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact" class="contact">
+
+<div class="container">
+
+<div class="section-title">
+
+<span>
+CONTACT
+</span>
+
+<h2 data-key="contactTitle">
+Request A Quote
+</h2>
+
+</div>
+
+<div class="contact-grid">
+
+<div class="contact-info">
+
+<div class="info-box">
+
+<h3>
+Phone
+</h3>
+
+<p>
+076 / 494 50 68
+</p>
+
+</div>
+
+<div class="info-box">
+
+<h3>
+huet.traiteur@gmail.com
+</h3>
+
+<p>
+contact@example.com
+</p>
+
+</div>
+
+<div class="info-box">
+
+<h3>
+Address
+</h3>
+
+<p>
+3970 Salquenen<br>
+Switzerland
+</p>
+
+</div>
+
+</div>
+
+<form class="contact-form">
+
+<input
+type="text"
+placeholder="Name"
+required
+>
+
+<input
+type="email"
+placeholder="Email"
+required
+>
+
+<input
+type="tel"
+placeholder="Phone"
+>
+
+<input
+type="date"
+>
+
+<input
+type="number"
+placeholder="Guests"
+>
+
+<textarea
+rows="6"
+placeholder="Tell us about your event..."
+></textarea>
+
+<button type="submit" class="btn btn-primary">
+Send Request
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<div class="footer-content">
+
+<h2>
+HUET TRAITEUR
+</h2>
+
+<p data-key="footerText">
+Authentic catering experiences across Switzerland.
+</p>
+
+<div class="footer-line"></div>
+
+<p>
+© 2025 HUET TRAITEUR
+</p>
+
+</div>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
